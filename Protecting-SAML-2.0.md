@@ -1,5 +1,5 @@
 
-Mastering SAML 2.0 Security: A Comprehensive Guide to Key Configurations
+# Mastering SAML 2.0 Security: A Comprehensive Guide to Key Configurations
 
 SAML 2.0 stands as the backbone for secure identity federation and Single Sign-On (SSO) across various systems. Security Assertion Markup Language (SAML) 2.0 was ratified as an OASIS Standard in March 2005. Since 2005 industry has seen a lot of breaches due to misconfigured SAML, to list out here are few examples 
 
@@ -29,7 +29,7 @@ Example: Some breaches have occurred because SAML assertions were not strictly c
 8. XML External Entity (XXE) Attacks
 Example: SAML assertions, being XML-based, have sometimes been exploited through XXE attacks if the XML parsers used by the service providers were not configured to prevent external entity processing. This could lead to information disclosure or even remote code execution in some contexts.
 
-Key Takeaways:
+### Key Takeaways:
 * Signature Validation: Always validate the entire structure of the SAML message, not just the presence of a signature.
 * Time and Audience Checks: Ensure that assertions are time-bound and audience-restricted to prevent replay and misdirection attacks.
 * Certificate Management: Securely manage signing certificates, ensuring they are not compromised or misused.
@@ -162,14 +162,14 @@ Example Configuration:
   </Attribute>
 </AttributeStatement>
 ```
-Security Enhancement:
+### Security Enhancement:
 Rich Identity Context: Allows for fine-grained access control based on detailed user attributes.
 
-Implementation Considerations:
+### Implementation Considerations:
 Attribute Minimization: Share only necessary attributes to comply with privacy laws.
 Mapping: Ensure attributes are correctly mapped between identity providers and service providers.
 
-General Tips:
+### General Tips:
 Testing: Perform thorough testing, including edge cases, to ensure SAML configurations behave as expected.
 Security Audits: Regularly audit your SAML setup for vulnerabilities or misconfigurations.
 User Education: Inform users about why different authentication methods might be required for different services.

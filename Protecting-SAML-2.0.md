@@ -162,10 +162,10 @@ Example Configuration:
   </Attribute>
 </AttributeStatement>
 ```
-### Security Enhancement:
+Security Enhancement:
 Rich Identity Context: Allows for fine-grained access control based on detailed user attributes.
 
-### Implementation Considerations:
+Implementation Considerations:
 Attribute Minimization: Share only necessary attributes to comply with privacy laws.
 Mapping: Ensure attributes are correctly mapped between identity providers and service providers.
 

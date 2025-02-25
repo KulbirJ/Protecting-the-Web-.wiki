@@ -283,3 +283,22 @@ RewriteRule .* - [R=405,L]
 > Reload: ```sudo systemctl reload apache2``` (Ubuntu) or ```httpd``` (CentOS)
 > Verify: ```https://yourdomain.com``` and [SecurityHeaders.com](https://securityheaders.com/).
 > TLS Check: [SSL Labs](https://www.ssllabs.com/ssltest/)
+
+
+***
+## Security Headers Explained
+
+* X-Content-Type-Options: nosniff - Prevents MIME-type sniffing.
+* X-Frame-Options: DENY - Blocks iframe embedding (clickjacking protection).
+* Content-Security-Policy (CSP) - Limits resource sources to mitigate XSS; customizable for app needs.
+* X-XSS-Protection: 1; mode=block - Legacy XSS filter for older browsers.
+* Strict-Transport-Security (HSTS) - Enforces HTTPS for 1 year with preload option.
+* Referrer-Policy - Controls referrer data for privacy.
+* Cache-Control/Pragma - Prevents caching of sensitive content.
+* Permissions-Policy - Restricts browser features (e.g., geolocation).
+* Server Hiding - Removes server version banners.
+
+
+***
+## Conclusion
+This guide equips IIS, NGINX, and Apache with HTTPS and comprehensive security headers, ensuring a secure web presence as of February, 2025. Each configuration is adaptable to static or dynamic sites, with room to customize based on specific needs. By implementing these setups, you align with zero trust principles, enhancing security in an increasingly distributed world.
